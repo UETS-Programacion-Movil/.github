@@ -6,14 +6,6 @@
 
 <br>
 
-<div align="center">
-  <a href="https://github.com/UETS-Programacion-Movil/Starter-kit">
-    <img src="https://img.shields.io/badge/🚀_CLONAR_STARTER--KIT_MOVIL-Click_Aquí_para_Comenzar-61DAFB?style=for-the-badge&logo=react&logoColor=black" height="42" />
-  </a>
-</div>
-
-<br>
-
 ---
 
 ## 🛠️ Pila Tecnológica del Curso
@@ -34,21 +26,22 @@
 ## 📌 Guía Rápida e Instructivos para Estudiantes
 
 <details>
-<summary><b>🚀 ¿Cómo empezar una práctica en React Native / Expo y GitHub? (Haz clic para desplegar)</b></summary>
+<summary><b>🚀 ¿Cómo inicializar y trabajar en un proyecto Expo con TypeScript? (Haz clic para desplegar)</b></summary>
 
 <br>
 
-1. **Clonar el Starter-Kit Oficial:**  
-   Abre tu terminal o consola de Git y ejecuta:
+1. **Crear un Nuevo Proyecto Expo:**  
+   En tu consola de comandos ejecuta:
    ```bash
-   git clone https://github.com/UETS-Programacion-Movil/Starter-kit.git
+   npx create-expo-app mi-proyecto-movil --template blank-typescript
    ```
-2. **Instalar Dependencias:**  
-   En la raíz del proyecto ejecuta:
+2. **Instalar Dependencias de Clase:**  
+   Ingresa a la carpeta del proyecto e instala las librerías necesarias:
    ```bash
+   cd mi-proyecto-movil
    npm install
    ```
-3. **Ejecutar en Expo:**  
+3. **Ejecutar en Expo Go o Emulador:**  
    Inicia el servidor de desarrollo ejecutable:
    ```bash
    npx expo start
